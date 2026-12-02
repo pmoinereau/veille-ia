@@ -281,5 +281,15 @@
 "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents": "2026-11-30",
 "https://huggingface.co/blog/allenai/olmicro": "2026-11-30",
 "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": "2026-11-30",
-"https://interconnects.ai/p/my-recent-talks-on-the-state-of-post": "2026-11-30"
+"https://interconnects.ai/p/my-recent-talks-on-the-state-of-post": "2026-11-30",
+"https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture": "2026-12-02",
+"https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx": "2026-12-02",
+"https://huggingface.co/blog/allenai/dr-tulu2": "2026-12-02",
+"https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": "2026-12-02",
+"https://databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert": "2026-12-02",
+"https://arxiv.org/abs/2611.37983": "2026-12-02",
+"https://arxiv.org/abs/2611.38541": "2026-12-02",
+"https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": "2026-12-02",
+"https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": "2026-12-02",
+"https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero": "2026-12-02"
 }
