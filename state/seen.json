@@ -1,16 +1,4 @@
 {
-"https://reddit.com/r/LocalLLaMA/comments/1xh4bnd/openais_major_results_over_the_last_3_months_came": "2026-10-28",
-"https://reddit.com/r/LocalLLaMA/comments/1xgx26j/a_13b_ocr_model_just_hit_9368_on_realworld": "2026-10-28",
-"https://latent.space/p/offline-coding": "2026-10-28",
-"https://latent.space/p/how_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands": "2026-10-28",
-"https://arxiv.org/abs/2610.36013": "2026-10-28",
-"https://arxiv.org/abs/2610.36538": "2026-10-28",
-"https://openai.com/index/retell-ai": "2026-10-28",
-"https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge": "2026-10-28",
-"https://huggingface.co/blog/allenai/novelty-bench": "2026-10-28",
-"https://brangus.io/survival-llm": "2026-10-28",
-"https://openai.com/index/legora-agentic-operating-system-for-legal-work": "2026-10-28",
-"https://simonwillison.net/2026/Oct/28/terk-terkowitz": "2026-10-28",
 "https://simonwillison.net/2026/Oct/28/github-octoverse-2026": "2026-10-29",
 "https://aws.amazon.com/blogs/machine-learning/building-an-agentic-ai-platform-on-amazon-bedrock-agentcore": "2026-10-29",
 "https://openai.com/index/legora": "2026-10-29",
@@ -361,5 +349,7 @@
 "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": "2026-12-12",
 "https://simonwillison.net/2026/Dec/11/gpt-63-astra": "2026-12-12",
 "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": "2026-12-12",
-"https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": "2026-12-12"
+"https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": "2026-12-12",
+"https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": "2026-12-13",
+"https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": "2026-12-13"
 }
