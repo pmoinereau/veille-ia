@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veille IA, 16 décembre 2026</title>
+<style>
+:root{
+  --bg:#f3f5f2; --ink:#1b2220; --muted:#5b6762; --rule:#d3dad6; --link:#0a5c8f;
+  --labs:#2f5fd0; --open:#1d8a5a; --agents:#b8572a; --entreprise:#7a4fb0;
+  --ml_data:#a8841a; --recherche:#c0392b; --communaute:#5f6f7a;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121715; --ink:#e4eae6; --muted:#97a39d; --rule:#2b3531; --link:#6cb6ec;
+  --labs:#7da2ff; --open:#4fcf93; --agents:#f09a6c; --entreprise:#b99aea;
+  --ml_data:#e0bd52; --recherche:#f2877a; --communaute:#9fb0bb;
+}}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--ink)}
+body{margin:0 auto;max-width:44rem;padding:3rem 1.25rem 4rem;
+  font:17px/1.55 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+a{color:inherit}
+header{margin-bottom:2.5rem}
+header h1{font-size:2.6rem;line-height:1.1;font-weight:600;margin:0 0 .6rem;letter-spacing:-.015em}
+header p{margin:0;color:var(--muted);font:.95rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header nav{margin-top:.8rem;font:.9rem system-ui,sans-serif}
+header nav a{color:var(--link)}
+article{border-left:4px solid var(--c,var(--rule));padding:.1rem 0 .1rem 1rem;margin:0 0 1.9rem}
+article h2{font-size:1.28rem;line-height:1.3;font-weight:600;margin:0 0 .25rem}
+article h2 a{text-decoration:none}
+article h2 a:hover{text-decoration:underline;text-underline-offset:.15em}
+.meta{font:.85rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);
+  display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin-bottom:.4rem}
+.meta .cat{color:var(--c);font-weight:600}
+article p{margin:0;color:var(--ink);opacity:.86;font-size:.97rem}
+.why{margin-top:.4rem;font:.8rem system-ui,sans-serif;color:var(--muted)}
+.empty{padding:1rem 0;color:var(--muted)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--rule);
+  font:.85rem/1.5 system-ui,sans-serif;color:var(--muted)}
+footer summary{cursor:pointer}
+footer ul{margin:.5rem 0 0;padding-left:1.1rem}
+.days{list-style:none;padding:0;margin:0}
+.days li{padding:.55rem 0;border-bottom:1px solid var(--rule);display:flex;gap:1rem;justify-content:space-between}
+.days a{text-decoration:none;font-size:1.1rem}
+.days a:hover{text-decoration:underline}
+.days span{font:.85rem system-ui,sans-serif;color:var(--muted)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+@media (max-width:520px){header h1{font-size:2rem}}
+</style>
+</head>
+<body>
+<header>
+  <h1>mercredi 16 décembre 2026</h1>
+  <p>10 articles retenus sur 196 candidats, 21 flux lus.</p>
+  <nav><a href="index.html">Jours précédents</a></nav>
+</header>
+<main>
+<article style="--c:var(--agents)">
+  <h2><a href="https://latent.space/p/harbor/">How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest</a></h2>
+  <div class="meta"><span class="cat">Agents et outils</span><span>Latent Space</span><span>il y a 4 h</span></div>
+  <p>How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...</p>
+  <div class="why">Mots-clés : agent, evals</div>
+</article>
+<article style="--c:var(--labs)">
+  <h2><a href="https://openai.com/index/enterprise-ai-in-2027">AI use is accelerating. So is the gap between companies.</a></h2>
+  <div class="meta"><span class="cat">Labs et modèles</span><span>OpenAI</span><span>il y a 19 h</span></div>
+  <p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>
+  <div class="why">Mots-clés : agentic, agent, enterprise</div>
+</article>
+<article style="--c:var(--communaute)">
+  <h2><a href="https://nu-mcp.nubank.com.br/?lang=en">Brazil&#x27;s Nubank will provide an MCP server for AI agents</a></h2>
+  <div class="meta"><span class="cat">Communauté</span><span>Hacker News (agents)</span><span>hier</span><span>125 points</span> <a href="https://news.ycombinator.com/item?id=50899739">discussion</a></div>
+  
+  <div class="why">Mots-clés : agent, MCP</div>
+</article>
+<article style="--c:var(--entreprise)">
+  <h2><a href="https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/">Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore</a></h2>
+  <div class="meta"><span class="cat">IA en entreprise</span><span>AWS Machine Learning</span><span>il y a 9 h</span></div>
+  <p>Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon&#x27;s corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury</p>
+  <div class="why">Mots-clés : agent, multi-agent</div>
+</article>
+<article style="--c:var(--agents)">
+  <h2><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/">datasette-agent-sandbox-sprites 0.1a0</a></h2>
+  <div class="meta"><span class="cat">Agents et outils</span><span>Simon Willison</span><span>il y a 3 h</span></div>
+  <p>Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly&#x27;s new Sprites 2.0 . See today&#x27;s video demo for details. Tags: datasette-agent , datasette , fly , sandboxing</p>
+  <div class="why">Mots-clés : agent</div>
+</article>
+<article style="--c:var(--open)">
+  <h2><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</a></h2>
+  <div class="meta"><span class="cat">Open source</span><span>Hugging Face</span><span>il y a 7 h</span></div>
+  
+  <div class="why">Mots-clés : LLM</div>
+</article>
+<article style="--c:var(--labs)">
+  <h2><a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/">How Gemini 4 is helping scientists accelerate their research</a></h2>
+  <div class="meta"><span class="cat">Labs et modèles</span><span>Google DeepMind</span><span>il y a 8 h</span></div>
+  
+  <div class="why">Mots-clés : Gemini</div>
+</article>
+<article style="--c:var(--labs)">
+  <h2><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/">Gemini Decision 2: A frontier decision model</a></h2>
+  <div class="meta"><span class="cat">Labs et modèles</span><span>Google DeepMind</span><span>il y a 16 h</span></div>
+  
+  <div class="why">Mots-clés : Gemini</div>
+</article>
+<article style="--c:var(--agents)">
+  <h2><a href="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/">[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use</a></h2>
+  <div class="meta"><span class="cat">Agents et outils</span><span>Latent Space</span><span>il y a 18 h</span></div>
+  <p>December 14, 2026 — What changes when you and the model can use the same Mac at the same time?</p>
+  <div class="why">Mots-clés : computer use</div>
+</article>
+<article style="--c:var(--recherche)">
+  <h2><a href="https://arxiv.org/abs/2612.19378">Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty</a></h2>
+  <div class="meta"><span class="cat">Recherche et analyse</span><span>arXiv cs.CL</span><span>il y a 20 h</span></div>
+  <p>arXiv:2612.19378v1 Announce Type: new Abstract: Learning analytics often relies on qualitative coding to identify, scale, and interpret constructs in data. Prior work has shown that disagreement between two large language model agents indicates ambiguity in a codebook. We extend that line of research in three ways. Fir</p>
+  <div class="why">Mots-clés : agent, large language model, Claude, GPT, Llama</div>
+</article>
+</main>
+<footer><p>Généré à 02:59.</p><details><summary>3 flux en erreur</summary><ul><li>r/LocalLLaMA (top du jour) : HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day</li><li>VentureBeat IA : HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/</li><li>Import AI : HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed</li></ul></details></footer>
+</body>
+</html>

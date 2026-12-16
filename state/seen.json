@@ -1,14 +1,4 @@
 {
-"https://reddit.com/r/LocalLLaMA/comments/1xjsjhy/ai_changes_so_fast_any_saved_knowledge_gets": "2026-10-31",
-"https://reddit.com/r/LocalLLaMA/comments/1xjfuqh/introducing_deepseekv41flash1017_dynamic_v31": "2026-10-31",
-"https://simonwillison.net/2026/Oct/30/nesformer": "2026-10-31",
-"https://aws.amazon.com/blogs/machine-learning/preview-web-apps-live-as-your-coding-agent-builds-them-with-amazon-bedrock-agentcore-runtime": "2026-10-31",
-"https://aws.amazon.com/blogs/machine-learning/how-worldwide-express-automated-freight-exceptions-with-amazon-bedrock": "2026-10-31",
-"https://developer.nvidia.com/blog/build-specialized-agents-on-a-stack-you-control-with-nvidia-nemoclaw": "2026-10-31",
-"https://simonwillison.net/2026/Oct/29/api-credits": "2026-10-31",
-"https://huggingface.co/blog/nvidia/nemotron-halloween": "2026-10-31",
-"https://interconnects.ai/p/was-i-wrong-about-open-models-and": "2026-10-31",
-"https://microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence": "2026-10-31",
 "https://reddit.com/r/LocalLLaMA/comments/1xl0oqz/are_bespoke_inference_engines_overhyped_my_strata": "2026-11-01",
 "https://reddit.com/r/LocalLLaMA/comments/1xkz4lf/glm53flash_on_our_h200s_does_most_of_my_coding": "2026-11-01",
 "https://simonwillison.net/2026/Oct/31/datasette-llm": "2026-11-01",
@@ -341,5 +331,15 @@
 "https://arxiv.org/abs/2612.17474": "2026-12-15",
 "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands": "2026-12-15",
 "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt": "2026-12-15",
-"https://air.security/blog-posts/ai-hulud": "2026-12-15"
+"https://air.security/blog-posts/ai-hulud": "2026-12-15",
+"https://latent.space/p/harbor": "2026-12-16",
+"https://openai.com/index/enterprise-ai-in-2027": "2026-12-16",
+"https://nu-mcp.nubank.com.br?lang=en": "2026-12-16",
+"https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore": "2026-12-16",
+"https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": "2026-12-16",
+"https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16",
+"https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-16",
+"https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": "2026-12-16",
+"https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": "2026-12-16",
+"https://arxiv.org/abs/2612.19378": "2026-12-16"
 }
