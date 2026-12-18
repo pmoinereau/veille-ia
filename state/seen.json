@@ -1,10 +1,4 @@
 {
-"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence": "2026-11-02",
-"https://reddit.com/r/LocalLLaMA/comments/1xlmu81/liveswap_cuda_workloads_llamacpp_comfyui_strata": "2026-11-02",
-"https://reddit.com/r/LocalLLaMA/comments/1xlwrh1/deepseek_v41_flash_1017_is_really_golden": "2026-11-02",
-"https://arxiv.org/abs/2610.41291": "2026-11-02",
-"https://arxiv.org/abs/2610.41698": "2026-11-02",
-"https://simonwillison.net/2026/Nov/1/kyle-kingsbury": "2026-11-02",
 "https://simonwillison.net/2026/Nov/2/llm": "2026-11-03",
 "https://latent.space/p/ainews-llms-can-read-write-neural-network-weights-weight-space-programming-cuts-autoresearch-out-of": "2026-11-03",
 "https://aws.amazon.com/blogs/machine-learning/agentic-engineering-intelligence-with-amazon-nova-multimodal-embeddings-and-amazon-bedrock-agentcore": "2026-11-03",
@@ -350,5 +344,15 @@
 "https://simonwillison.net/2026/Dec/16/datasette-enrichments": "2026-12-17",
 "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": "2026-12-17",
 "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": "2026-12-17",
-"https://anthropic.com/news/model-hardware-standard-arm": "2026-12-17"
+"https://anthropic.com/news/model-hardware-standard-arm": "2026-12-17",
+"https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2": "2026-12-18",
+"https://simonwillison.net/2026/Dec/18/hang-xu": "2026-12-18",
+"https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": "2026-12-18",
+"https://arxiv.org/abs/2612.27322": "2026-12-18",
+"https://arxiv.org/abs/2612.27474": "2026-12-18",
+"https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer": "2026-12-18",
+"https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-18",
+"https://latent.space/p/langchain-agents": "2026-12-18",
+"https://anthropic.com/conjectures": "2026-12-18",
+"https://latent.space/p/ainews-claude-conjectures": "2026-12-18"
 }
