@@ -1,14 +1,4 @@
 {
-"https://simonwillison.net/2026/Nov/2/llm": "2026-11-03",
-"https://latent.space/p/ainews-llms-can-read-write-neural-network-weights-weight-space-programming-cuts-autoresearch-out-of": "2026-11-03",
-"https://aws.amazon.com/blogs/machine-learning/agentic-engineering-intelligence-with-amazon-nova-multimodal-embeddings-and-amazon-bedrock-agentcore": "2026-11-03",
-"https://reddit.com/r/LocalLLaMA/comments/1xm28e6/official_statement_qwen_models_will_stick_to_open": "2026-11-03",
-"https://reddit.com/r/LocalLLaMA/comments/1xm102d/unsloth_vs_gsqrco_512k_context_deepseekv41_gguf": "2026-11-03",
-"https://aws.amazon.com/blogs/machine-learning/build-efficient-agents-with-knowledge-distillation-on-amazon-sagemaker-ai": "2026-11-03",
-"https://arxiv.org/abs/2611.00244": "2026-11-03",
-"https://arxiv.org/abs/2611.00935": "2026-11-03",
-"https://latent.space/p/building_legal_agents_when_you_can_t_see_the_data_-_jacob_lauritzen_cto_of_legora": "2026-11-03",
-"https://openai.com/index/heimstaden": "2026-11-03",
 "https://reddit.com/r/LocalLLaMA/comments/1xnanyh/keeping_up_with_new_inference_engines": "2026-11-04",
 "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity": "2026-11-04",
 "https://reddit.com/r/LocalLLaMA/comments/1xmyji8/can_qwen_directly_control_the_robot_as_well_as": "2026-11-04",
@@ -354,5 +344,15 @@
 "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-18",
 "https://latent.space/p/langchain-agents": "2026-12-18",
 "https://anthropic.com/conjectures": "2026-12-18",
-"https://latent.space/p/ainews-claude-conjectures": "2026-12-18"
+"https://latent.space/p/ainews-claude-conjectures": "2026-12-18",
+"https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-19",
+"https://openai.com/index/human-oversight-of-ai-research": "2026-12-19",
+"https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore": "2026-12-19",
+"https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo": "2026-12-19",
+"https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
+"https://anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19",
+"https://latent.space/p/databricks-unity-ontology": "2026-12-19",
+"https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": "2026-12-19",
+"https://simonwillison.net/2026/Dec/18/gilad-edelman": "2026-12-19",
+"https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations": "2026-12-19"
 }
