@@ -1,14 +1,4 @@
 {
-"https://openai.com/index/introducing-gpt-6-cyber": "2026-11-06",
-"https://reddit.com/r/LocalLLaMA/comments/1xoubyo/lawyer_with_too_many_gpus_part_4_deepseekv41flash": "2026-11-06",
-"https://reddit.com/r/LocalLLaMA/comments/1xoqc59/add_support_for_the_xing4_0_by_shuxiaoqiong_pull": "2026-11-06",
-"https://arxiv.org/abs/2611.05827": "2026-11-06",
-"https://arxiv.org/abs/2611.06116": "2026-11-06",
-"https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips": "2026-11-06",
-"https://microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit": "2026-11-06",
-"https://openai.com/index/merge-builds-with-openai": "2026-11-06",
-"https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations": "2026-11-06",
-"https://huggingface.co/blog/open-asr-leaderboard-liva": "2026-11-06",
 "https://reddit.com/r/LocalLLaMA/comments/1xpmj33/nousresearcharete27b_hugging_face_qwen_finetune": "2026-11-07",
 "https://reddit.com/r/LocalLLaMA/comments/1xplkdu/bartowskixingchenagi_xing4029ba4bgguf_hugging_face": "2026-11-07",
 "https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate": "2026-11-07",
@@ -343,5 +333,15 @@
 "https://arxiv.org/abs/2612.29724": "2026-12-21",
 "https://arxiv.org/abs/2612.30413": "2026-12-21",
 "https://openai.com/index/next-generation-game-development": "2026-12-21",
-"https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": "2026-12-21"
+"https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": "2026-12-21",
+"https://simonwillison.net/2026/Dec/21/claude-5-6": "2026-12-22",
+"https://commontraces.org": "2026-12-22",
+"https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": "2026-12-22",
+"https://latent.space/p/ainews-claude-opus-sonnet-5-6": "2026-12-22",
+"https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos": "2026-12-22",
+"https://arxiv.org/abs/2612.31549": "2026-12-22",
+"https://arxiv.org/abs/2612.31619": "2026-12-22",
+"https://simonwillison.net/2026/Dec/21/artificial-analysis": "2026-12-22",
+"https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": "2026-12-22",
+"https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": "2026-12-22"
 }
