@@ -1,11 +1,4 @@
 {
-"https://reddit.com/r/LocalLLaMA/comments/1xpmj33/nousresearcharete27b_hugging_face_qwen_finetune": "2026-11-07",
-"https://reddit.com/r/LocalLLaMA/comments/1xplkdu/bartowskixingchenagi_xing4029ba4bgguf_hugging_face": "2026-11-07",
-"https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate": "2026-11-07",
-"https://aws.amazon.com/blogs/machine-learning/taxonomy-of-agentic-primitives-in-amazon-quick": "2026-11-07",
-"https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": "2026-11-07",
-"https://latent.space/p/ainews-anthropic-ipo-whither-now": "2026-11-07",
-"https://huggingface.co/blog/allenai/toyblocks": "2026-11-07",
 "https://reddit.com/r/LocalLLaMA/comments/1xqd058/use_your_phone_to_monitor_anything_with_local": "2026-11-08",
 "https://reddit.com/r/LocalLLaMA/comments/1xqbesv/effects_of_kv_cache_quantization_on_qwen38_27b": "2026-11-08",
 "https://simonwillison.net/2026/Nov/7/link-rel-next": "2026-11-08",
@@ -343,5 +336,14 @@
 "https://arxiv.org/abs/2612.31619": "2026-12-22",
 "https://simonwillison.net/2026/Dec/21/artificial-analysis": "2026-12-22",
 "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": "2026-12-22",
-"https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": "2026-12-22"
+"https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": "2026-12-22",
+"https://simonwillison.net/2026/Dec/23/boris-cherny": "2026-12-23",
+"https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": "2026-12-23",
+"https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock": "2026-12-23",
+"https://simonwillison.net/2026/Dec/22/llm-anthropic": "2026-12-23",
+"https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": "2026-12-23",
+"https://arxiv.org/abs/2612.35593": "2026-12-23",
+"https://arxiv.org/abs/2612.35696": "2026-12-23",
+"https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23",
+"https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": "2026-12-23"
 }
