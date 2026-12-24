@@ -1,7 +1,4 @@
 {
-"https://reddit.com/r/LocalLLaMA/comments/1xqd058/use_your_phone_to_monitor_anything_with_local": "2026-11-08",
-"https://reddit.com/r/LocalLLaMA/comments/1xqbesv/effects_of_kv_cache_quantization_on_qwen38_27b": "2026-11-08",
-"https://simonwillison.net/2026/Nov/7/link-rel-next": "2026-11-08",
 "https://reddit.com/r/LocalLLaMA/comments/1xrq2fv/m4_pro_vs_m5_pro_24gb_qwen_38_flash_next_iq3_with": "2026-11-09",
 "https://reddit.com/r/LocalLLaMA/comments/1xrathc/how_much_code_do_ai_models_and_harnesses_add_i": "2026-11-09",
 "https://simonwillison.net/2026/Nov/9/details-summary": "2026-11-09",
@@ -345,5 +342,15 @@
 "https://arxiv.org/abs/2612.35593": "2026-12-23",
 "https://arxiv.org/abs/2612.35696": "2026-12-23",
 "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23",
-"https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": "2026-12-23"
+"https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": "2026-12-23",
+"https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": "2026-12-24",
+"https://latent.space/p/ainews-agent-oversight": "2026-12-24",
+"https://arxiv.org/abs/2612.37846": "2026-12-24",
+"https://arxiv.org/abs/2612.37895": "2026-12-24",
+"https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": "2026-12-24",
+"https://simonwillison.net/2026/Dec/23/datasette-edit": "2026-12-24",
+"https://github.com/erfanzar/inferrex": "2026-12-24",
+"https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24",
+"https://latent.space/p/openai-agentic-modes": "2026-12-24",
+"https://simonwillison.net/2026/Dec/22/datasette-export-database": "2026-12-24"
 }
