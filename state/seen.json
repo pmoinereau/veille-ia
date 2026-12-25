@@ -1,13 +1,4 @@
 {
-"https://reddit.com/r/LocalLLaMA/comments/1xrq2fv/m4_pro_vs_m5_pro_24gb_qwen_38_flash_next_iq3_with": "2026-11-09",
-"https://reddit.com/r/LocalLLaMA/comments/1xrathc/how_much_code_do_ai_models_and_harnesses_add_i": "2026-11-09",
-"https://simonwillison.net/2026/Nov/9/details-summary": "2026-11-09",
-"https://arxiv.org/abs/2611.08780": "2026-11-09",
-"https://arxiv.org/abs/2611.09506": "2026-11-09",
-"https://simonwillison.net/2026/Nov/9/hn-50421091": "2026-11-09",
-"https://latent.space/p/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco": "2026-11-09",
-"https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan": "2026-11-09",
-"https://huggingface.co/blog/amazon/higher-order-pruning-experts": "2026-11-09",
 "https://simonwillison.net/2026/Nov/10/muse-ember": "2026-11-10",
 "https://reddit.com/r/LocalLLaMA/comments/1xsaurn/cudarocm_dualbackends_llm_inference_for": "2026-11-10",
 "https://aws.amazon.com/blogs/machine-learning/pluggable-agentic-ai-framework-a-seven-layer-composable-enterprise-agentic-ai-reference-architecture-on-amazon-bedrock-agentcore": "2026-11-10",
@@ -352,5 +343,10 @@
 "https://github.com/erfanzar/inferrex": "2026-12-24",
 "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24",
 "https://latent.space/p/openai-agentic-modes": "2026-12-24",
-"https://simonwillison.net/2026/Dec/22/datasette-export-database": "2026-12-24"
+"https://simonwillison.net/2026/Dec/22/datasette-export-database": "2026-12-24",
+"https://arxiv.org/abs/2612.40208": "2026-12-25",
+"https://arxiv.org/abs/2612.40371": "2026-12-25",
+"https://simonwillison.net/2026/Dec/25/building-datasette-plugins": "2026-12-25",
+"https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": "2026-12-25",
+"https://simonwillison.net/2026/Dec/24/dbshare-town": "2026-12-25"
 }
