@@ -1,14 +1,4 @@
 {
-"https://simonwillison.net/2026/Nov/10/llm-gemini": "2026-11-11",
-"https://huggingface.co/blog/qvac/botpsy": "2026-11-11",
-"https://reddit.com/r/LocalLLaMA/comments/1xswmb7/the_surprising_effectiveness_of_deleting_weights": "2026-11-11",
-"https://aws.amazon.com/blogs/machine-learning/autonomous-treasury-agents-how-trovata-built-an-ai-native-solution-on-amazon-bedrock-and-agentcore": "2026-11-11",
-"https://reddit.com/r/LocalLLaMA/comments/1xsocrj/my_08b_finetune_proofreads_spanish_at_138_ms_per": "2026-11-11",
-"https://aws.amazon.com/blogs/machine-learning/how-tcs-built-an-agentic-test-orchestrator-with-amazon-bedrock-agentcore": "2026-11-11",
-"https://latent.space/p/resend": "2026-11-11",
-"https://openai.com/index/cogent-security": "2026-11-11",
-"https://pietromiotti.com/latest/maya-site": "2026-11-11",
-"https://arxiv.org/abs/2611.13426": "2026-11-11",
 "https://reddit.com/r/LocalLLaMA/comments/1xub4s2/after_four_years_of_development_are_llms_capable": "2026-11-12",
 "https://simonwillison.net/2026/Nov/11/aws-emulator": "2026-11-12",
 "https://reddit.com/r/LocalLLaMA/comments/1xu6td8/chat_refactor_gemma4_to_build_loose_schema_rules": "2026-11-12",
@@ -340,5 +330,8 @@
 "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": "2026-12-25",
 "https://simonwillison.net/2026/Dec/24/dbshare-town": "2026-12-25",
 "https://simonwillison.net/2026/Dec/26/sholto-douglas": "2026-12-26",
-"https://simonwillison.net/2026/Dec/25/pelican-brass-band": "2026-12-26"
+"https://simonwillison.net/2026/Dec/25/pelican-brass-band": "2026-12-26",
+"https://simonwillison.net/2026/Dec/27/endings-and-beginnings": "2026-12-27",
+"https://simonwillison.net/2026/Dec/27/hn-51072289": "2026-12-27",
+"https://latent.space/p/goodfire-2": "2026-12-27"
 }
