@@ -1,14 +1,4 @@
 {
-"https://huggingface.co/blog/ggml-org/llama-cpp-v1": "2026-11-13",
-"https://reddit.com/r/LocalLLaMA/comments/1xut6z0/inferencekit_opensource_plugin_to_optimize_any": "2026-11-13",
-"https://reddit.com/r/LocalLLaMA/comments/1xumdj4/intel_arc_vulkan_prefill_got_a_dedicated_fa": "2026-11-13",
-"https://aws.amazon.com/blogs/machine-learning/build-composable-interoperable-multi-agent-systems-with-a2a-on-aws": "2026-11-13",
-"https://simonwillison.net/2026/Nov/12/llm-gemini": "2026-11-13",
-"https://aws.amazon.com/blogs/machine-learning/optimizing-cost-per-task-and-proving-agent-roi-on-amazon-bedrock": "2026-11-13",
-"https://arxiv.org/abs/2611.14925": "2026-11-13",
-"https://arxiv.org/abs/2611.14935": "2026-11-13",
-"https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": "2026-11-13",
-"https://deepmind.google/blog/introducing-gemini-4-hydrogen": "2026-11-13",
 "https://reddit.com/r/LocalLLaMA/comments/1xvxyhj/can_openweight_llms_can_predict_the_effects_of": "2026-11-14",
 "https://reddit.com/r/LocalLLaMA/comments/1xvh4ag/weight_space_programming_for_quantization_nace": "2026-11-14",
 "https://interconnects.ai/p/open-source-ai-without-jensen": "2026-11-14",
@@ -325,5 +315,10 @@
 "https://simonwillison.net/2026/Dec/27/hn-51072289": "2026-12-27",
 "https://latent.space/p/goodfire-2": "2026-12-27",
 "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "2026-12-28",
-"https://simonwillison.net/2026/Dec/27/git-repos-static": "2026-12-28"
+"https://simonwillison.net/2026/Dec/27/git-repos-static": "2026-12-28",
+"https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "2026-12-29",
+"https://arxiv.org/abs/2612.41495": "2026-12-29",
+"https://arxiv.org/abs/2612.42955": "2026-12-29",
+"https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": "2026-12-29",
+"https://latent.space/p/ainews-declaude": "2026-12-29"
 }
