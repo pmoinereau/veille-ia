@@ -1,14 +1,4 @@
 {
-"https://reddit.com/r/LocalLLaMA/comments/1xvxyhj/can_openweight_llms_can_predict_the_effects_of": "2026-11-14",
-"https://reddit.com/r/LocalLLaMA/comments/1xvh4ag/weight_space_programming_for_quantization_nace": "2026-11-14",
-"https://interconnects.ai/p/open-source-ai-without-jensen": "2026-11-14",
-"https://aws.amazon.com/blogs/machine-learning/production-mlops-at-gs-caltex-with-amazon-sagemaker-canvas-part-1": "2026-11-14",
-"https://aws.amazon.com/blogs/machine-learning/how-natera-designed-an-agentic-ai-system-for-lab-ops-with-amazon-bedrock-agentcore": "2026-11-14",
-"https://openai.com/index/introducing-chatgpt-wallet": "2026-11-14",
-"https://openai.com/business/customer-stories/shield": "2026-11-14",
-"https://simonwillison.net/2026/Nov/13/datasette-cluster-map": "2026-11-14",
-"https://simonwillison.net/2026/Nov/13/datasette-leaflet": "2026-11-14",
-"https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla": "2026-11-14",
 "https://simonwillison.net/2026/Nov/14/datasette-llm": "2026-11-15",
 "https://reddit.com/r/LocalLLaMA/comments/1xwerbo/qwen3_4b_8b_14b_at_27_bits_per_weight_with_leech": "2026-11-15",
 "https://reddit.com/r/LocalLLaMA/comments/1xwv5p4/13gpu_asrock_mining_motherboard_for_local_llms": "2026-11-15",
@@ -320,5 +310,12 @@
 "https://arxiv.org/abs/2612.41495": "2026-12-29",
 "https://arxiv.org/abs/2612.42955": "2026-12-29",
 "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": "2026-12-29",
-"https://latent.space/p/ainews-declaude": "2026-12-29"
+"https://latent.space/p/ainews-declaude": "2026-12-29",
+"https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": "2026-12-30",
+"https://simonwillison.net/2026/Dec/30/helen-toner": "2026-12-30",
+"https://arxiv.org/abs/2612.45785": "2026-12-30",
+"https://arxiv.org/abs/2612.45943": "2026-12-30",
+"https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "2026-12-30",
+"https://latent.space/p/dailygram": "2026-12-30",
+"https://interconnects.ai/p/2026-interconnects-year-in-review": "2026-12-30"
 }
