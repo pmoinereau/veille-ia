@@ -1,10 +1,4 @@
 {
-"https://simonwillison.net/2026/Nov/14/datasette-llm": "2026-11-15",
-"https://reddit.com/r/LocalLLaMA/comments/1xwerbo/qwen3_4b_8b_14b_at_27_bits_per_weight_with_leech": "2026-11-15",
-"https://reddit.com/r/LocalLLaMA/comments/1xwv5p4/13gpu_asrock_mining_motherboard_for_local_llms": "2026-11-15",
-"https://magazine.sebastianraschka.com/p/understanding-positional-embeddings": "2026-11-15",
-"https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard": "2026-11-15",
-"https://simonwillison.net/2026/Nov/14/datasette-vega": "2026-11-15",
 "https://reddit.com/r/LocalLLaMA/comments/1xx7qbf/i_have_created_a_tool_to_observe_what_happens": "2026-11-16",
 "https://reddit.com/r/LocalLLaMA/comments/1xx0fqn/cpuonly_boost_for_q2_0_on_avxvnni_pull_request": "2026-11-16",
 "https://simonwillison.net/2026/Nov/15/datasette-agent": "2026-11-16",
@@ -317,5 +311,14 @@
 "https://arxiv.org/abs/2612.45943": "2026-12-30",
 "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "2026-12-30",
 "https://latent.space/p/dailygram": "2026-12-30",
-"https://interconnects.ai/p/2026-interconnects-year-in-review": "2026-12-30"
+"https://interconnects.ai/p/2026-interconnects-year-in-review": "2026-12-30",
+"https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": "2026-12-31",
+"https://arxiv.org/abs/2612.47719": "2026-12-31",
+"https://arxiv.org/abs/2612.47781": "2026-12-31",
+"https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": "2026-12-31",
+"https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": "2026-12-31",
+"https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": "2026-12-31",
+"https://simonwillison.net/2026/Dec/30/jarvis": "2026-12-31",
+"https://simonwillison.net/2026/Dec/30/amos-wenger": "2026-12-31",
+"https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "2026-12-31"
 }
